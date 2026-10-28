@@ -1,5 +1,5 @@
 <h2>Breeze Spawn</h2>
-<p><a href="https://github.com/Serilum/Breeze-Spawn"><img src="https://serilum.com/assets/images/logo/breeze-spawn.png"></a></p><h2>Download</h2>
+<p><a href="https://github.com/Serilum/Breeze-Spawn"><img src="https://workflow.serilum.com/web/logo/128/breeze-spawn.png" width="100" height="100"></a></p><h2>Download</h2>
 <p>You can download Breeze Spawn on CurseForge and Modrinth:</p><p>&nbsp;&nbsp;CurseForge: &nbsp;&nbsp;<a href="https://curseforge.com/minecraft/mc-mods/breeze-spawn">https://curseforge.com/minecraft/mc-mods/breeze-spawn</a><br>&nbsp;&nbsp;Modrinth: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://modrinth.com/mod/breeze-spawn">https://modrinth.com/mod/breeze-spawn</a></p>
 <h2>Issue Tracker</h2>
 <p>To keep a better overview of all mods, the issue tracker is located in a separate repository.<br>&nbsp;&nbsp;For issues, ideas, suggestions or anything else, please follow this link:</p>
@@ -18,7 +18,7 @@
 <p><a href="https://serilum.com/configuration-guide" target="_blank" rel="nofollow"><img src="https://cdn.serilum.com/description/badges/configuration-guide.svg" alt="Configuration guide" width="220" height="49"></a></p>
 <p>&nbsp;&nbsp;&nbsp;<span style="font-size:18px">All available config options:</span></p>
 <div class="spoiler" style="margin-left:10px;padding-left:10px">
-<p><span style="font-size:14px"><strong>chanceBlazeIsBreeze</strong></span><span style="font-size:12px;color:#8a8d91">&nbsp;&nbsp;default 0.1, min 0, max 1.0</span><br><span style="font-size:13px">The chance a blaze that has spawned is a breeze entity.</span></p>
+<p><span style="font-size:14px"><strong>chanceBlazeIsBreeze</strong></span><span style="font-size:12px;color:#8a8d91">&nbsp;&nbsp;default 0.1, min 0, max 1.0</span><br><span style="font-size:13px">The chance a blaze that has spawned is a breeze entity.</span><br><br><span style="font-size:14px"><strong>dimensionsToSpawnIn</strong></span><span style="font-size:12px;color:#8a8d91">&nbsp;&nbsp;default ""</span><br><span style="font-size:13px">Dimensions in which blazes can turn into breezes, separated by a comma. Leave empty for every dimension. For example: 'minecraft:the_nether'.</span><br><br><span style="font-size:14px"><strong>biomesToSpawnIn</strong></span><span style="font-size:12px;color:#8a8d91">&nbsp;&nbsp;default ""</span><br><span style="font-size:13px">Biomes in which blazes can turn into breezes, separated by a comma. Biome tags work too, starting with a '#'. Leave empty for every biome. For example: 'minecraft:nether_wastes,minecraft:soul_sand_valley'.</span></p>
 </div>
 <h2><br><br><br><img src="https://cdn.serilum.com/description/nameplate/showcase.svg" alt="Showcase" width="838" height="64"></h2>
 <p><span style="font-size:14px"><strong>The breeze can spawn everywhere, but will be most challenging together with a blaze spawner:</strong></span><br><picture><img src="https://cdn.serilum.com/projects/breeze-spawn/a.png" alt=""></picture></p>
