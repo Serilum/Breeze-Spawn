@@ -1,7 +1,7 @@
 package com.serilum.breezespawn;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.breezespawn.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.breezespawn.util.Reference;
 import net.neoforged.bus.api.IEventBus;

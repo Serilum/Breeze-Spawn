@@ -1,6 +1,6 @@
 package com.serilum.breezespawn.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.breezespawn.util.Reference;
 
 import java.util.Arrays;

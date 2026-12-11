@@ -2,8 +2,8 @@ package com.serilum.breezespawn;
 
 import com.serilum.breezespawn.config.ConfigHandler;
 import com.serilum.breezespawn.util.Reference;
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import net.minecraft.world.entity.EntityTypes;
 
 public class ModCommon {
