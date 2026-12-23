@@ -13,6 +13,7 @@ public class ConfigHandler extends DuskConfig {
 	@Entry(min = 0, max = 1.0) public static double chanceBlazeIsBreeze = 0.1;
 	@Entry(registry = "dimension") public static String dimensionsToSpawnIn = "";
 	@Entry(registry = "worldgen/biome") public static String biomesToSpawnIn = "";
+	@Entry public static boolean blazesFromSpawnersCanBeBreezes = false;
 
 	public static void initConfig() {
 		configMetaData.put("chanceBlazeIsBreeze", Arrays.asList(
@@ -23,6 +24,9 @@ public class ConfigHandler extends DuskConfig {
 		));
 		configMetaData.put("biomesToSpawnIn", Arrays.asList(
 			"Biomes in which blazes can turn into breezes, separated by a comma. Biome tags work too, starting with a '#'. Leave empty for every biome. For example: 'minecraft:nether_wastes,minecraft:soul_sand_valley'."
+		));
+		configMetaData.put("blazesFromSpawnersCanBeBreezes", Arrays.asList(
+			"Whether blazes from spawners can turn into breezes too."
 		));
 
 		DuskConfig.init(Reference.NAME, Reference.MOD_ID, ConfigHandler.class);

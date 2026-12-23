@@ -18,6 +18,7 @@ public class ModCommon {
 		samObject = new SAMObject(EntityTypes.BLAZE, EntityTypes.BREEZE, null, ConfigHandler.chanceBlazeIsBreeze, false, false, false, false, false, Integer.MAX_VALUE);
 		samObject.dimensionIds = ConfigHandler.dimensionsToSpawnIn;
 		samObject.biomeIds = ConfigHandler.biomesToSpawnIn;
+		samObject.alsoFromSpawner = ConfigHandler.blazesFromSpawnersCanBeBreezes;
 
 		ConfigCallback.CONFIG_CHANGED.register((String modid) -> {
 			if (!modid.equals(Reference.MOD_ID)) {
@@ -27,6 +28,7 @@ public class ModCommon {
 			samObject.changeChance = ConfigHandler.chanceBlazeIsBreeze;
 			samObject.dimensionIds = ConfigHandler.dimensionsToSpawnIn;
 			samObject.biomeIds = ConfigHandler.biomesToSpawnIn;
+			samObject.alsoFromSpawner = ConfigHandler.blazesFromSpawnersCanBeBreezes;
 		});
 	}
 }
